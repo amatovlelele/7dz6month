@@ -1,0 +1,18 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+*.sqlite3
+
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+
+.vscode/
+.idea/
+
+*.log
